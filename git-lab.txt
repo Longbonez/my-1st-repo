@@ -1,0 +1,2 @@
+Git hands-on practice
+Learning clone, add, commit and push.
